@@ -1,0 +1,2 @@
+La cosa più interessante è capire come realizzare l'algoritmo più elegante, funzionale, efficiente, per simulare la partita.
+Ci possono essere molti modi e vorrei provarne alcuni per capire quali sono i migliori e approfondire questo argomento
